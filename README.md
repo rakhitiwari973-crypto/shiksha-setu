@@ -33,6 +33,8 @@ https://github.com/rakhitiwari973-crypto/shiksha-setu
 🎯 Project Objective
 
 To help out-of-school children access government education support and make the admission process easier to track.
+Note: This is a demo project with test data only. 
+Database security policies are kept open for demonstration.
 
 👩‍💻 Developer
 
